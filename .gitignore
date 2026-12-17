@@ -1,0 +1,12 @@
+# Keep unreleased frames and local work out of the repo
+data/
+private/
+*.tif
+*.tiff
+*.jp2
+*.laz
+*.las
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
